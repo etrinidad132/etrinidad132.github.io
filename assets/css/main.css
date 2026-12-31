@@ -2476,7 +2476,7 @@ ul.major-icons li {
 }
 
 ul.major-icons li .icon,
-ul.major-icons li #icon {
+ul.major-icons li .skill-icon {
   -webkit-transform: rotate(45deg);
   transform: rotate(45deg);
   border-radius: 4px;
@@ -2490,7 +2490,7 @@ ul.major-icons li #icon {
 }
 
 ul.major-icons li .icon:before,
-ul.major-icons li #icon:before {
+ul.major-icons li .skill-icon:before {
   -webkit-transform: rotate(-45deg);
   transform: rotate(-45deg);
   display: inline-block;
@@ -2792,7 +2792,7 @@ button:disabled,
 }
 
 .main.style2 ul.major-icons li .icon,
-.main.style2 ul.major-icons li #icon {
+.main.style2 ul.major-icons li .skill-icon {
   border-color: #ffffff;
 }
 
@@ -2896,7 +2896,7 @@ button:disabled,
 }
 
 #header ul.major-icons li .icon,
-#header ul.major-icons li #icon {
+#header ul.major-icons li .skill-icon {
   border-color: #ffffff;
 }
 
@@ -3087,7 +3087,7 @@ body.is-preload #header:after {
 }
 
 #footer ul.major-icons li .icon,
-#footer ul.major-icons li #icon {
+#footer ul.major-icons li .skill-icon {
   border-color: #ffffff;
 }
 

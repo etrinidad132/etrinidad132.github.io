@@ -1745,3 +1745,9 @@ body.is-preload {
     @include padding(2em, 1em, (0, 0, _size(element-margin), 0));
   }
 }
+
+.load-note {
+  margin: -1em 0 1em 0;
+  font-size: 0.8em;
+  opacity: 0.75;
+}

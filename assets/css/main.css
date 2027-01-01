@@ -3346,3 +3346,8 @@ body.is-preload #header:after {
   }
 }
 /*# sourceMappingURL=main.css.map */
+.load-note {
+  margin: -1em 0 1em 0;
+  font-size: 0.8em;
+  opacity: 0.75;
+}
